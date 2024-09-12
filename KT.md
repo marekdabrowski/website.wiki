@@ -1,0 +1,1 @@
+Tu będą informacje o konfiguracji serwerów systemu KT
